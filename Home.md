@@ -23,3 +23,19 @@ _S2:_ Cache provided by server NextJS
 **Scenario**: Cache pages that have been visited to enhance UX and avoid unnecessary fetches
 
 ![image](https://github.com/user-attachments/assets/e7ca0000-e5a5-43d0-9435-0396b59aa2fc)
+
+## Accessibility
+
+### Forms
+
+* Ensuring that users recognize errors by using descriptive colors and names (useful for assistive technology)
+
+![Captura de tela 2025-01-08 232748](https://github.com/user-attachments/assets/d6eba898-fdde-4258-9d98-98115465ba33)
+
+* Keyboard Accessibility - page elements are interactive with the keyboard
+
+https://github.com/user-attachments/assets/4183419e-6a7c-46b3-92df-6ddbe8b2c696
+
+
+
+
