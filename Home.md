@@ -26,6 +26,11 @@ _S2:_ Cache provided by server NextJS
 
 ## Accessibility
 
+* Semantic HTML and ARIA
+
+![image](https://github.com/user-attachments/assets/081d8e7f-fff9-4983-be82-5b2966010b70)
+_Caption: Code of the IntroductionLogin component that is used on the login page_
+
 ### Forms
 
 * Ensuring that users recognize errors by using descriptive colors and names (useful for assistive technology)
