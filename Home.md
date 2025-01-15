@@ -1,5 +1,28 @@
 # Frontend
 
+## Brainstorming and Prototyping
+
+- UI design
+
+![image](https://github.com/rogigs/bank-me/assets/49894949/e9ea691c-2b79-4402-916d-7bd28e038d1d)
+
+- Definição das rotas
+  - Authentication
+    - /[entities]/registrar
+    - /[entities]/multiplos-registros
+    - /[entities]/editar
+    - /[entities]/deletar
+    - /[entities]/ver-mais
+   - No Authentication
+     - /
+     - /criar-conta
+- Design System 
+  - The colors are based on the logo of a fictitious company
+- Architecture
+  - SSR
+  - Layers
+  - Atomic design
+
 ## Web Performance
 
 **Scenario:** In the first path "/, the Logo Image is the Largest Contentful Paint(CLS) at screen. So, we need put attribute fetchPriority to do the image loading faster could.
@@ -25,6 +48,11 @@ _S2:_ Cache provided by server NextJS
 ![image](https://github.com/user-attachments/assets/e7ca0000-e5a5-43d0-9435-0396b59aa2fc)
 
 ## Accessibility
+
+* Definition of language
+
+` <html lang="pt-br">`
+Caption: Code of frontend/src/app/layout.tsx
 
 * Semantic HTML and ARIA
 
@@ -58,4 +86,15 @@ _tool:_ Narrator
 
 _ps: The website its in pt-BR but my personal computer is english. So, narrator read Bitwarden tool in english e website em portuguese_
 
+# Backend
+
+## Brainstorming and Prototyping
+
+- Database modeling
+
+![Screenshot 2024-06-02 213350](https://github.com/rogigs/bank-me/assets/49894949/2be7ce4f-3997-4157-ac14-ec3571e3af5a)
+
+- Definition of contract
+- Architecture
+  - Layers
 
