@@ -6,7 +6,7 @@
 
 ![image](https://github.com/rogigs/bank-me/assets/49894949/e9ea691c-2b79-4402-916d-7bd28e038d1d)
 
-- Definição das rotas
+- Route definition
   - Authentication
     - /[entities]/registrar
     - /[entities]/multiplos-registros
@@ -18,6 +18,7 @@
      - /criar-conta
 - Design System 
   - The colors are based on the logo of a fictitious company
+  - The font is widely used in modern financial projects
 - Architecture
   - SSR
   - Layers
