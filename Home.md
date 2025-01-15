@@ -52,7 +52,10 @@ _S2:_ Cache provided by server NextJS
 * Definition of language
 
 ` <html lang="pt-br">`
-Caption: Code of frontend/src/app/layout.tsx
+
+_Caption: Code of frontend/src/app/layout.tsx_
+
+Because of that, ARIA messages and routes are in Portuguese (pt-BR).
 
 * Semantic HTML and ARIA
 
