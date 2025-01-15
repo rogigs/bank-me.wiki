@@ -76,7 +76,7 @@ https://github.com/user-attachments/assets/4183419e-6a7c-46b3-92df-6ddbe8b2c696
 | ![image](https://github.com/user-attachments/assets/b8a9b0dd-bd9b-4d6d-bcef-f4183108abc3) | ![image](https://github.com/user-attachments/assets/5ba79d39-fa03-43f6-a3cc-08cb097a6cb5) | ![image](https://github.com/user-attachments/assets/eab6738b-060b-4ca5-8f47-2261fecbe554) |
 
 
-* ATS test 
+* ATS test - Manual
 
 _environment:_ Windows 11
 
@@ -84,7 +84,11 @@ _tool:_ Narrator
 
 [test_narrator_windows.webm](https://github.com/user-attachments/assets/571119b8-581d-4fd5-a568-0f0b86803258)
 
-_ps: The website its in pt-BR but my personal computer is english. So, narrator read Bitwarden tool in english e website em portuguese_
+_ps: The website is in Portuguese (pt-BR), but my personal computer is set to English. Therefore, the narrator reads the Bitwarden tool in English and the website in Portuguese_
+
+* Lighthouse test - Automated
+
+![image](https://github.com/user-attachments/assets/5aa85b2f-5e0b-4516-a7c5-0230e633e6a1)
 
 # Backend
 
