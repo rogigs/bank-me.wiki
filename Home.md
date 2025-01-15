@@ -41,6 +41,21 @@ _Caption: Code of the IntroductionLogin component that is used on the login page
 
 https://github.com/user-attachments/assets/4183419e-6a7c-46b3-92df-6ddbe8b2c696
 
+* Semantic HTML, autocomplete and ARIA
 
+| FormLogin                                                                                 | FormField                                                                                 | FormFieldError                                                                            |
+| ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| ![image](https://github.com/user-attachments/assets/b8a9b0dd-bd9b-4d6d-bcef-f4183108abc3) | ![image](https://github.com/user-attachments/assets/5ba79d39-fa03-43f6-a3cc-08cb097a6cb5) | ![image](https://github.com/user-attachments/assets/eab6738b-060b-4ca5-8f47-2261fecbe554) |
+
+
+* ATS test 
+
+_environment:_ Windows 11
+
+_tool:_ Narrator
+
+[test_narrator_windows.webm](https://github.com/user-attachments/assets/571119b8-581d-4fd5-a568-0f0b86803258)
+
+_ps: The website its in pt-BR but my personal computer is english. So, narrator read Bitwarden tool in english e website em portuguese_
 
 
